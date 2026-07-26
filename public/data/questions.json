@@ -1,217 +1,771 @@
 [
   {
     "id": "mod-computer-organization-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [计算机组成原理] 的过程里，关于“计算机组成原理 环境依赖搭建与运行机制”的核心考点，以下表述最为准确的是？",
+    "stem": "冯·诺依曼体系结构的核心思想是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "程序和数据分别存放在两个独立存储器中"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "存储程序：指令和数据以二进制形式共同存放在同一存储器中，机器按地址顺序取指执行"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "所有计算都由外设完成"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "指令必须用十进制表示"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“计算机组成原理 环境依赖搭建与运行机制”的正确答案为 A。解析：在 计算机组成原理 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "冯·诺依曼结构的核心是\"存储程序\"：程序与数据同存于一个存储器并按地址访问，CPU 依次取指-译码-执行。指令与数据分开存储的是哈佛结构。",
     "tags": [
-      "计算机组成原理",
-      "基础考点"
+      "冯诺依曼结构"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-computer-organization-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-computer-organization-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [计算机组成原理] 的过程里，关于“计算机组成原理 配置文件覆盖与属性解析”的核心考点，以下表述最为准确的是？",
+    "stem": "计算机中带符号整数普遍采用补码表示，主要原因是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "补码可以表示的数比原码少"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "补码使加减法统一为加法运算，且 0 的表示唯一"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "补码不需要符号位"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "补码只能表示正数"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“计算机组成原理 配置文件覆盖与属性解析”的正确答案为 A。解析：在 计算机组成原理 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "补码下减法可转化为加法（A-B = A+(-B) 的补码），硬件只需一套加法器；且 +0 与 -0 编码相同，还能多表示一个最小负数（如 8 位可表示 -128）。",
     "tags": [
-      "计算机组成原理",
-      "基础考点"
+      "数据表示",
+      "补码"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-computer-organization-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-computer-organization-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [计算机组成原理] 的过程里，关于“计算机组成原理 API 接口规范与数据通信”的核心考点，以下表述最为准确的是？",
+    "stem": "8 位补码 1111 1111 表示的十进制真值是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "255"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "-1"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "-127"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "-128"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“计算机组成原理 API 接口规范与数据通信”的正确答案为 A。解析：在 计算机组成原理 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "最高位为 1 是负数，按位取反加 1 得 0000 0001，即绝对值 1，故真值为 -1。255 是把它当无符号数的解释；-128 的补码是 1000 0000。",
     "tags": [
-      "计算机组成原理",
-      "基础考点"
+      "补码",
+      "数制转换"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-computer-organization-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-computer-organization-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [计算机组成原理] 的过程里，关于“计算机组成原理 核心控制器与数据校验机制”的核心考点，以下表述最为准确的是？",
+    "stem": "CPU 中程序计数器（PC）的作用是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "保存当前指令执行的中间结果"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "存放下一条要执行指令的地址"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "存放从内存取出的数据"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "对指令进行译码"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“计算机组成原理 核心控制器与数据校验机制”的正确答案为 A。解析：在 计算机组成原理 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "PC 保存下一条指令的地址，取指后自动增量（或被转移指令修改）。保存当前指令的是 IR（指令寄存器），译码由译码器完成，数据缓冲用 MDR。",
     "tags": [
-      "计算机组成原理",
-      "基础考点"
+      "CPU",
+      "寄存器"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-computer-organization-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-computer-organization-q-5",
-    "slug": "question-course-3-6",
+    "slug": "question-5",
     "type": "single",
-    "stem": "在学习 [计算机组成原理] 的过程里，关于“计算机组成原理 缓存优化与垃圾回收调优”的核心考点，以下表述最为准确的是？",
+    "stem": "存储器层次结构（寄存器-Cache-主存-辅存）设计的主要目的是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "降低功耗"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "在速度、容量与成本之间取得平衡，使系统兼具接近高速层的速度与低价大容量"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "方便携带"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "取消主存"
       }
     ],
     "answer": [
-      "0"
+      "B"
     ],
-    "explanation": "关于“计算机组成原理 缓存优化与垃圾回收调优”的正确答案为 A。解析：在 计算机组成原理 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "利用程序访问的局部性原理，把最常用数据放在小而快的上层（寄存器、Cache），大量数据放在便宜的下层（主存、磁盘），整体上以接近 Cache 的速度获得接近磁盘的容量与单位成本。",
     "tags": [
-      "计算机组成原理",
-      "基础考点"
+      "存储层次"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-computer-organization-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-6",
+    "slug": "question-6",
+    "type": "single",
+    "stem": "某机主频 2GHz，程序共执行 4×10^9 条指令，平均 CPI 为 2，该程序的 CPU 执行时间是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 秒"
+      },
+      {
+        "key": "B",
+        "text": "2 秒"
+      },
+      {
+        "key": "C",
+        "text": "4 秒"
+      },
+      {
+        "key": "D",
+        "text": "8 秒"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "CPU 时间 = 指令数 × CPI / 主频 = 4×10^9 × 2 / (2×10^9) = 4 秒。这是性能公式的基本应用：性能优化可从减少指令数、降低 CPI、提高主频三方面入手。",
+    "tags": [
+      "性能计算",
+      "CPI"
     ],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-computer-organization-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "关于 Cache 三种映射方式，下列说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接映射每个主存块可放入任意 Cache 行"
+      },
+      {
+        "key": "B",
+        "text": "全相联映射硬件比较开销最小"
+      },
+      {
+        "key": "C",
+        "text": "组相联映射把 Cache 分组，主存块映射到固定组、组内任意行，是命中率与硬件成本的折中"
+      },
+      {
+        "key": "D",
+        "text": "直接映射的命中率总是最高"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "直接映射每个主存块只能放到唯一行（冲突多、命中率低但硬件简单）；全相联可放任意行（命中率高但需全行并行比较，开销大）；组相联组间直接映射、组内全相联，是两者折中，被现代 CPU 广泛采用。",
+    "tags": [
+      "Cache",
+      "映射方式"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "Cache 写策略中，\"写回法\"（write-back）的特点是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "每次写命中都同时写 Cache 和主存"
+      },
+      {
+        "key": "B",
+        "text": "写命中只修改 Cache 并置脏位，被替换出去时才写回主存，减少访存次数"
+      },
+      {
+        "key": "C",
+        "text": "写不命中时直接丢弃数据"
+      },
+      {
+        "key": "D",
+        "text": "不需要脏位支持"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "写回法只改 Cache 并用脏位标记，块被替换时才把脏块写回主存，大幅减少主存写流量，但需要脏位且一致性维护更复杂。每次都写主存的是写直达法（write-through）。",
+    "tags": [
+      "Cache",
+      "写策略"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "RISC 与 CISC 的典型区别，下列说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "RISC 指令数量多且长度可变"
+      },
+      {
+        "key": "B",
+        "text": "RISC 采用定长指令、以寄存器-寄存器运算为主，访存仅靠 load/store 指令"
+      },
+      {
+        "key": "C",
+        "text": "CISC 只能用硬布线控制器实现"
+      },
+      {
+        "key": "D",
+        "text": "RISC 的寻址方式一般比 CISC 更多"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "RISC 特征：指令精简定长、寻址方式少、通用寄存器多、运算限于寄存器之间、仅 load/store 访存、利于流水线，多用硬布线控制。CISC 指令复杂变长、寻址方式多，常用微程序控制。",
+    "tags": [
+      "指令系统",
+      "RISC",
+      "CISC"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "五级流水线（取指-译码-执行-访存-写回）中，指令 add r1, r2, r3 后紧跟 sub r4, r1, r5，两者之间存在的冒险类型是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "结构冒险"
+      },
+      {
+        "key": "B",
+        "text": "数据冒险（RAW，写后读相关）"
+      },
+      {
+        "key": "C",
+        "text": "控制冒险"
+      },
+      {
+        "key": "D",
+        "text": "没有任何冒险"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "sub 需要读取 add 尚未写回的 r1，属于先写后读（RAW）数据冒险。解决方法：转发/旁路（forwarding）把 EX 结果直接送后续指令，必要时插入气泡暂停。结构冒险是部件冲突，控制冒险由转移指令引起。",
+    "tags": [
+      "流水线",
+      "数据冒险"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "中断向量表的作用是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "保存所有进程的上下文"
+      },
+      {
+        "key": "B",
+        "text": "存放各中断类型对应的中断服务程序入口地址，便于快速转入处理"
+      },
+      {
+        "key": "C",
+        "text": "缓存最近使用的指令"
+      },
+      {
+        "key": "D",
+        "text": "存放 DMA 传输的数据"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "CPU 响应中断后根据中断类型号查中断向量表，取得对应服务程序入口地址（向量），直接跳转执行，实现快速定位处理程序。这就是向量中断方式。",
+    "tags": [
+      "中断",
+      "中断向量"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "DMA 方式相对于程序中断方式进行 I/O 的最大优势是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "每传送一个字都要 CPU 执行一次中断服务程序"
+      },
+      {
+        "key": "B",
+        "text": "数据块传输由 DMA 控制器直接在外设与主存之间完成，仅在开始与结束时打扰 CPU"
+      },
+      {
+        "key": "C",
+        "text": "不需要占用总线"
+      },
+      {
+        "key": "D",
+        "text": "只能用于键盘等慢速设备"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "DMA 控制器接管总线后在设备与主存间直接搬运整块数据，CPU 只需初始化和处理传输结束中断，适合磁盘等高速块设备。中断方式每个字都需 CPU 介入；DMA 仍需占用总线（周期挪用/成组传送）。",
+    "tags": [
+      "DMA",
+      "输入输出"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "某 Cache 命中率 95%，命中时访问时间 2ns，缺失时需再访问主存 100ns（缺失代价）。平均访存时间约为？",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 ns"
+      },
+      {
+        "key": "B",
+        "text": "7 ns"
+      },
+      {
+        "key": "C",
+        "text": "12 ns"
+      },
+      {
+        "key": "D",
+        "text": "102 ns"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "平均访存时间 = 命中时间 + 缺失率 × 缺失代价 = 2 + 0.05 × 100 = 7ns。该公式说明提升命中率或降低缺失代价（多级 Cache）都能显著改善平均性能。",
+    "tags": [
+      "Cache",
+      "平均访存时间",
+      "性能计算"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "IEEE 754 单精度浮点数由哪几部分组成？",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 位符号 + 8 位移码表示的阶码 + 23 位尾数（隐含首位 1）"
+      },
+      {
+        "key": "B",
+        "text": "1 位符号 + 11 位阶码 + 52 位尾数"
+      },
+      {
+        "key": "C",
+        "text": "8 位符号 + 8 位阶码 + 16 位尾数"
+      },
+      {
+        "key": "D",
+        "text": "2 位符号 + 10 位阶码 + 20 位尾数"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "单精度 32 位：符号 1 位、阶码 8 位（偏置 127 的移码）、尾数 23 位，规格化数隐含整数位 1，实际精度 24 位。11 位阶码 + 52 位尾数是双精度（64 位）的格式。",
+    "tags": [
+      "浮点数",
+      "IEEE754"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-computer-organization-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "下列哪些属于 CPU 内部的组成部件？",
+    "options": [
+      {
+        "key": "A",
+        "text": "运算器（ALU）"
+      },
+      {
+        "key": "B",
+        "text": "控制器"
+      },
+      {
+        "key": "C",
+        "text": "通用寄存器组"
+      },
+      {
+        "key": "D",
+        "text": "机械硬盘"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "CPU 由运算器（ALU、暂存寄存器等）、控制器（PC、IR、译码器、时序电路）和寄存器组等构成，现代 CPU 还集成多级 Cache。机械硬盘是外存设备。",
+    "tags": [
+      "CPU",
+      "组成结构"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-computer-organization-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "提高 Cache 命中率或整体访存性能的有效手段有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "增大 Cache 容量或提高相联度"
+      },
+      {
+        "key": "B",
+        "text": "编写具有良好空间/时间局部性的程序（如按行优先遍历二维数组）"
+      },
+      {
+        "key": "C",
+        "text": "采用多级 Cache 结构"
+      },
+      {
+        "key": "D",
+        "text": "把 Cache 块大小设置为 1 字节"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "容量与相联度提升可减少失效；局部性好的访问模式充分利用已调入的块；多级 Cache 降低缺失代价。块大小过小无法利用空间局部性（过大又浪费带宽增加冲突），1 字节块显然不合理，D 错误。",
+    "tags": [
+      "Cache",
+      "局部性"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "关于指令寻址方式，下列说法正确的有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "立即寻址的操作数直接包含在指令中，取数最快"
+      },
+      {
+        "key": "B",
+        "text": "寄存器寻址的操作数在寄存器中，不需要访存"
+      },
+      {
+        "key": "C",
+        "text": "间接寻址需要额外访存以获得操作数的有效地址"
+      },
+      {
+        "key": "D",
+        "text": "相对寻址以程序计数器 PC 为基准加位移量，常用于转移指令与位置无关代码"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "四项均正确：立即数随指令取出无需访存；寄存器寻址仅访问寄存器；间接寻址先取地址再取数（至少两次访存）；相对寻址 EA=PC+偏移，支持程序浮动装载，是分支指令的常用方式。",
+    "tags": [
+      "寻址方式",
+      "指令系统"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "关于流水线冒险及其对策，下列说法正确的有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "结构冒险源于硬件资源冲突，可通过指令、数据 Cache 分离等方式缓解"
+      },
+      {
+        "key": "B",
+        "text": "数据冒险可用转发（旁路）技术减少甚至消除停顿"
+      },
+      {
+        "key": "C",
+        "text": "控制冒险由分支指令引起，可用分支预测、延迟槽等技术缓解"
+      },
+      {
+        "key": "D",
+        "text": "load-use 冒险即使有转发也通常需要插入一个气泡"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "四项均正确：取指与访存争用存储器的结构冒险靠分离 Cache/多端口解决；转发把 ALU 结果直通后续指令；分支预测降低控制冒险代价；load 的数据在 MEM 段末才可用，紧跟的使用指令即便转发也需停顿一拍。",
+    "tags": [
+      "流水线",
+      "冒险"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-computer-organization-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "机器字长是指 CPU 一次能处理的二进制数据的位数，通常与通用寄存器的宽度一致。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。机器字长决定一次整数运算的数据宽度，与 ALU 宽度、通用寄存器位数一致，是\"32 位/64 位 CPU\"说法的由来，也影响可寻址空间与运算精度。",
+    "tags": [
+      "机器字长"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "主存的存取速度通常比 CPU 寄存器快。",
+    "options": [],
+    "answer": [
+      "F"
+    ],
+    "explanation": "错误。速度顺序为：寄存器 > Cache > 主存 > 辅存。寄存器在 CPU 内部一个时钟周期即可访问，主存（DRAM）访问需上百个时钟周期，两者差距正是引入 Cache 的原因。",
+    "tags": [
+      "存储层次"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-computer-organization-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "n 位加法运算中，若最高数值位的进位与符号位的进位不同（Cn ⊕ Cn-1 = 1），则发生了溢出。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。这是双进位（进位异或）判溢出法：符号位进位与最高数值位进位不一致说明结果超出补码表示范围。也可用双符号位法：两符号位为 01（正溢）或 10（负溢）时溢出。",
+    "tags": [
+      "溢出判断",
+      "补码运算"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "微程序控制器把每条机器指令解释为一段微程序存放在控制存储器中，其速度一般比硬布线控制器慢，但更易于修改和扩充指令。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。微程序控制通过逐条读取微指令产生控制信号，需访问控制存储器故速度较慢，但设计规整、改指令只需改微码；硬布线用组合逻辑直接产生信号，速度快但修改困难，适合 RISC。",
+    "tags": [
+      "控制器",
+      "微程序"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-computer-organization-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "简述程序访问的局部性原理（两种局部性），以及它对 Cache 设计的意义。",
+    "options": [],
+    "answer": [
+      "时间局部性指刚访问的数据近期可能再被访问，空间局部性指邻近地址可能被访问；Cache据此保留最近使用块并按块整体调入|时间局部性和空间局部性；前者支持Cache保留最近访问内容，后者支持以块为单位预取相邻数据"
+    ],
+    "explanation": "时间局部性：最近被访问的存储单元（如循环体指令、频繁使用的变量）在不久的将来很可能再次被访问；空间局部性：被访问单元附近的单元（如顺序执行的指令、数组连续元素）很可能即将被访问。Cache 据此设计：以块（行）为单位从主存调入利用空间局部性，用 LRU 等策略保留最近使用块利用时间局部性，从而以小容量获得高命中率。",
+    "tags": [
+      "局部性原理",
+      "Cache"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-computer-organization-c-2",
     "knowledge_points": [],
     "estimated_time": 5
   },
   {
-    "id": "mod-computer-organization-q-6",
-    "slug": "question-course-3-7",
-    "type": "single",
-    "stem": "在学习 [计算机组成原理] 的过程里，关于“计算机组成原理 可观测性日志与分布式链路监控”的核心考点，以下表述最为准确的是？",
-    "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
-    ],
+    "id": "mod-computer-organization-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "简述一条指令的完整执行过程（指令周期的主要阶段），以取数加法指令 ADD R1, [addr] 为例。",
+    "options": [],
     "answer": [
-      "0"
+      "取指(按PC取指令入IR、PC自增)→译码(分析操作码与寻址方式)→计算有效地址并访存取操作数→ALU执行加法→结果写回寄存器，期间检查中断|取指、译码、取操作数(访存)、执行运算、写回结果，必要时响应中断进入下一指令周期"
     ],
-    "explanation": "关于“计算机组成原理 可观测性日志与分布式链路监控”的正确答案为 A。解析：在 计算机组成原理 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "1) 取指：PC 内容送 MAR，读主存，指令经 MDR 装入 IR，PC 自增；2) 译码：分析操作码得知是加法、分析寻址方式得知需访存；3) 取操作数：形成有效地址 addr 送 MAR，访存把操作数读入；4) 执行：ALU 完成 R1 与操作数相加；5) 写回：结果写入 R1，并根据结果置状态标志；6) 周期末检查有无中断请求，无则按 PC 进入下一条指令的取指。",
     "tags": [
-      "计算机组成原理",
-      "基础考点"
+      "指令周期",
+      "数据通路"
     ],
-    "difficulty": "medium",
-    "chapter": "course-3",
+    "difficulty": "hard",
+    "chapter": "mod-computer-organization-c-3",
     "knowledge_points": [],
     "estimated_time": 5
   }

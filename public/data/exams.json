@@ -1,9 +1,9 @@
 [
   {
     "id": "mod-computer-organization-exam-1",
-    "slug": "final-exam",
-    "title": "计算机组成原理 核心期末综合自测",
-    "summary": "全面检验您对 计算机组成原理 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "计算机组成原理基础入门测验",
+    "summary": "覆盖冯·诺依曼结构、补码表示、CPU 寄存器与存储层次等入门知识。",
     "difficulty": "easy",
     "questionIds": [
       "mod-computer-organization-q-1",
@@ -11,21 +11,56 @@
       "mod-computer-organization-q-3",
       "mod-computer-organization-q-4",
       "mod-computer-organization-q-5",
-      "mod-computer-organization-q-6"
+      "mod-computer-organization-q-15",
+      "mod-computer-organization-q-19",
+      "mod-computer-organization-q-20",
+      "mod-computer-organization-q-6",
+      "mod-computer-organization-q-11"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-computer-organization-exam-2",
-    "slug": "basic-exam",
-    "title": "计算机组成原理 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "计算机组成原理进阶强化测验",
+    "summary": "聚焦 Cache 映射与写策略、流水线冒险、寻址方式与 DMA 等 408 核心考点。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-computer-organization-q-1",
-      "mod-computer-organization-q-2",
-      "mod-computer-organization-q-3"
+      "mod-computer-organization-q-6",
+      "mod-computer-organization-q-7",
+      "mod-computer-organization-q-8",
+      "mod-computer-organization-q-9",
+      "mod-computer-organization-q-10",
+      "mod-computer-organization-q-12",
+      "mod-computer-organization-q-16",
+      "mod-computer-organization-q-17",
+      "mod-computer-organization-q-21",
+      "mod-computer-organization-q-22",
+      "mod-computer-organization-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-computer-organization-exam-3",
+    "slug": "final-exam",
+    "title": "计算机组成原理综合模拟考试",
+    "summary": "综合考查平均访存时间计算、IEEE 754、流水线与指令周期，模拟考研难度。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-computer-organization-q-7",
+      "mod-computer-organization-q-9",
+      "mod-computer-organization-q-10",
+      "mod-computer-organization-q-13",
+      "mod-computer-organization-q-14",
+      "mod-computer-organization-q-16",
+      "mod-computer-organization-q-18",
+      "mod-computer-organization-q-21",
+      "mod-computer-organization-q-22",
+      "mod-computer-organization-q-23",
+      "mod-computer-organization-q-24",
+      "mod-computer-organization-q-12"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
