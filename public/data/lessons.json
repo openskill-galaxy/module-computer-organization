@@ -3,66 +3,102 @@
     "id": "mod-computer-organization-l-1",
     "courseId": "mod-computer-organization-c-1",
     "order": 1,
-    "title": "计算机组成原理 环境依赖搭建与运行机制",
+    "title": "补码的表示与溢出",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# 计算机组成原理 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `计算机组成原理` 的开发实践中，`计算机组成原理 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 计算机组成原理 生产实践示例\nconsole.log(\"Initializing 计算机组成原理 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括数据表示、补码、溢出判断、补码运算。",
+    "contentMarkdown": "## 例题1 · 补码\n\n计算机中带符号整数普遍采用补码表示，主要原因是？\n\n- A. 补码可以表示的数比原码少\n- B. 补码使加减法统一为加法运算，且 0 的表示唯一\n- C. 补码不需要符号位\n- D. 补码只能表示正数\n\n**参考答案**　B\n\n补码下减法可转化为加法（A-B = A+(-B) 的补码），硬件只需一套加法器；且 +0 与 -0 编码相同，还能多表示一个最小负数（如 8 位可表示 -128）。\n\n## 例题2 · 补码运算\n\nn 位加法运算中，若最高数值位的进位与符号位的进位不同（Cn ⊕ Cn-1 = 1），则发生了溢出。\n\n**参考答案**　正确\n\n正确。这是双进位（进位异或）判溢出法：符号位进位与最高数值位进位不一致说明结果超出补码表示范围。也可用双符号位法：两符号位为 01（正溢）或 10（负溢）时溢出。",
+    "knowledgePoints": [
+      "co-kp-0018",
+      "co-kp-0032"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-computer-organization-q-2",
+      "mod-computer-organization-q-21"
+    ]
   },
   {
     "id": "mod-computer-organization-l-2",
     "courseId": "mod-computer-organization-c-1",
     "order": 2,
-    "title": "计算机组成原理 配置文件覆盖与属性解析",
+    "title": "寄存器与指令周期",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# 计算机组成原理 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `计算机组成原理` 的开发实践中，`计算机组成原理 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 计算机组成原理 生产实践示例\nconsole.log(\"Initializing 计算机组成原理 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括CPU、寄存器、指令周期、数据通路。",
+    "contentMarkdown": "## 例题1 · 寄存器\n\nCPU 中程序计数器（PC）的作用是？\n\n- A. 保存当前指令执行的中间结果\n- B. 存放下一条要执行指令的地址\n- C. 存放从内存取出的数据\n- D. 对指令进行译码\n\n**参考答案**　B\n\nPC 保存下一条指令的地址，取指后自动增量（或被转移指令修改）。保存当前指令的是 IR（指令寄存器），译码由译码器完成，数据缓冲用 MDR。\n\n## 例题2 · 数据通路\n\n简述一条指令的完整执行过程（指令周期的主要阶段），以取数加法指令 ADD R1, [addr] 为例。\n\n**参考答案**　取指(按PC取指令入IR、PC自增)→译码(分析操作码与寻址方式)→计算有效地址并访存取操作数→ALU执行加法→结果写回寄存器，期间检查中断|取指、译码、取操作数(访存)、执行运算、写回结果，必要时响应中断进入下一指令周期\n\n1) 取指：PC 内容送 MAR，读主存，指令经 MDR 装入 IR，PC 自增；2) 译码：分析操作码得知是加法、分析寻址方式得知需访存；3) 取操作数：形成有效地址 addr 送 MAR，访存把操作数读入；4) 执行：ALU 完成 R1 与操作数相加；5) 写回：结果写入 R1，并根据结果置状态标志；6) 周期末检查有无中断请求，无则按 PC 进入下一条指令的取指。",
+    "knowledgePoints": [
+      "co-kp-0088",
+      "co-kp-0086"
+    ],
+    "estimatedMinutes": 16,
+    "practiceQuestionIds": [
+      "mod-computer-organization-q-4",
+      "mod-computer-organization-q-24"
+    ]
   },
   {
     "id": "mod-computer-organization-l-3",
     "courseId": "mod-computer-organization-c-2",
     "order": 1,
-    "title": "计算机组成原理 API 接口规范与数据通信",
+    "title": "指令寻址与流水线冒险",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# 计算机组成原理 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `计算机组成原理` 的开发实践中，`计算机组成原理 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 计算机组成原理 生产实践示例\nconsole.log(\"Initializing 计算机组成原理 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括寻址方式、指令系统、流水线、数据冒险。",
+    "contentMarkdown": "## 例题1 · 指令系统\n\n关于指令寻址方式，下列说法正确的有哪些？\n\n- A. 立即寻址的操作数直接包含在指令中，取数最快\n- B. 寄存器寻址的操作数在寄存器中，不需要访存\n- C. 间接寻址需要额外访存以获得操作数的有效地址\n- D. 相对寻址以程序计数器 PC 为基准加位移量，常用于转移指令与位置无关代码\n\n**参考答案**　A、B、C、D\n\n四项均正确：立即数随指令取出无需访存；寄存器寻址仅访问寄存器；间接寻址先取地址再取数（至少两次访存）；相对寻址 EA=PC+偏移，支持程序浮动装载，是分支指令的常用方式。\n\n## 例题2 · 数据冒险\n\n五级流水线（取指-译码-执行-访存-写回）中，指令 add r1, r2, r3 后紧跟 sub r4, r1, r5，两者之间存在的冒险类型是？\n\n- A. 结构冒险\n- B. 数据冒险（RAW，写后读相关）\n- C. 控制冒险\n- D. 没有任何冒险\n\n**参考答案**　B\n\nsub 需要读取 add 尚未写回的 r1，属于先写后读（RAW）数据冒险。解决方法：转发/旁路（forwarding）把 EX 结果直接送后续指令，必要时插入气泡暂停。结构冒险是部件冲突，控制冒险由转移指令引起。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-computer-organization-q-17",
+      "mod-computer-organization-q-10"
+    ]
   },
   {
     "id": "mod-computer-organization-l-4",
     "courseId": "mod-computer-organization-c-2",
     "order": 2,
-    "title": "计算机组成原理 核心控制器与数据校验机制",
+    "title": "缓存层次与映射",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# 计算机组成原理 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `计算机组成原理` 的开发实践中，`计算机组成原理 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 计算机组成原理 生产实践示例\nconsole.log(\"Initializing 计算机组成原理 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括存储层次、Cache、映射方式。",
+    "contentMarkdown": "## 例题1 · 存储层次\n\n存储器层次结构（寄存器-Cache-主存-辅存）设计的主要目的是？\n\n- A. 降低功耗\n- B. 在速度、容量与成本之间取得平衡，使系统兼具接近高速层的速度与低价大容量\n- C. 方便携带\n- D. 取消主存\n\n**参考答案**　B\n\n利用程序访问的局部性原理，把最常用数据放在小而快的上层（寄存器、Cache），大量数据放在便宜的下层（主存、磁盘），整体上以接近 Cache 的速度获得接近磁盘的容量与单位成本。\n\n## 例题2 · 映射方式\n\n关于 Cache 三种映射方式，下列说法正确的是？\n\n- A. 直接映射每个主存块可放入任意 Cache 行\n- B. 全相联映射硬件比较开销最小\n- C. 组相联映射把 Cache 分组，主存块映射到固定组、组内任意行，是命中率与硬件成本的折中\n- D. 直接映射的命中率总是最高\n\n**参考答案**　C\n\n直接映射每个主存块只能放到唯一行（冲突多、命中率低但硬件简单）；全相联可放任意行（命中率高但需全行并行比较，开销大）；组相联组间直接映射、组内全相联，是两者折中，被现代 CPU 广泛采用。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-computer-organization-q-5",
+      "mod-computer-organization-q-7"
+    ]
   },
   {
     "id": "mod-computer-organization-l-5",
     "courseId": "mod-computer-organization-c-3",
     "order": 1,
-    "title": "计算机组成原理 缓存优化与垃圾回收调优",
+    "title": "计算 CPI 与平均访存时间",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# 计算机组成原理 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `计算机组成原理` 的开发实践中，`计算机组成原理 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 计算机组成原理 生产实践示例\nconsole.log(\"Initializing 计算机组成原理 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括性能计算、CPI、Cache、平均访存时间。",
+    "contentMarkdown": "## 例题1 · CPI\n\n某机主频 2GHz，程序共执行 4×10^9 条指令，平均 CPI 为 2，该程序的 CPU 执行时间是？\n\n- A. 1 秒\n- B. 2 秒\n- C. 4 秒\n- D. 8 秒\n\n**参考答案**　C\n\nCPU 时间 = 指令数 × CPI / 主频 = 4×10^9 × 2 / (2×10^9) = 4 秒。这是性能公式的基本应用：性能优化可从减少指令数、降低 CPI、提高主频三方面入手。\n\n## 例题2 · 性能计算\n\n某 Cache 命中率 95%，命中时访问时间 2ns，缺失时需再访问主存 100ns（缺失代价）。平均访存时间约为？\n\n- A. 2 ns\n- B. 7 ns\n- C. 12 ns\n- D. 102 ns\n\n**参考答案**　B\n\n平均访存时间 = 命中时间 + 缺失率 × 缺失代价 = 2 + 0.05 × 100 = 7ns。该公式说明提升命中率或降低缺失代价（多级 Cache）都能显著改善平均性能。",
+    "knowledgePoints": [
+      "co-kp-0009"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-computer-organization-q-6",
+      "mod-computer-organization-q-13"
+    ]
   },
   {
     "id": "mod-computer-organization-l-6",
     "courseId": "mod-computer-organization-c-3",
     "order": 2,
-    "title": "计算机组成原理 可观测性日志与分布式链路监控",
+    "title": "中断与 DMA 的数据通路",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# 计算机组成原理 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `计算机组成原理` 的开发实践中，`计算机组成原理 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 计算机组成原理 生产实践示例\nconsole.log(\"Initializing 计算机组成原理 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括中断、中断向量、DMA、输入输出。",
+    "contentMarkdown": "## 例题1 · 中断向量\n\n中断向量表的作用是？\n\n- A. 保存所有进程的上下文\n- B. 存放各中断类型对应的中断服务程序入口地址，便于快速转入处理\n- C. 缓存最近使用的指令\n- D. 存放 DMA 传输的数据\n\n**参考答案**　B\n\nCPU 响应中断后根据中断类型号查中断向量表，取得对应服务程序入口地址（向量），直接跳转执行，实现快速定位处理程序。这就是向量中断方式。\n\n## 例题2 · 输入输出\n\nDMA 方式相对于程序中断方式进行 I/O 的最大优势是？\n\n- A. 每传送一个字都要 CPU 执行一次中断服务程序\n- B. 数据块传输由 DMA 控制器直接在外设与主存之间完成，仅在开始与结束时打扰 CPU\n- C. 不需要占用总线\n- D. 只能用于键盘等慢速设备\n\n**参考答案**　B\n\nDMA 控制器接管总线后在设备与主存间直接搬运整块数据，CPU 只需初始化和处理传输结束中断，适合磁盘等高速块设备。中断方式每个字都需 CPU 介入；DMA 仍需占用总线（周期挪用/成组传送）。",
+    "knowledgePoints": [
+      "co-kp-0120",
+      "co-kp-0124",
+      "co-kp-0128"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-computer-organization-q-11",
+      "mod-computer-organization-q-12"
+    ]
   }
 ]

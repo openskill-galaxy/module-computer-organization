@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "计算机组成原理",
+  "name": "OpenSkill Galaxy — 计算机组成原理",
+  "description": "面向计算机专业学生软件工程学生准备考研408学习嵌入式操作系统体系结构和底层编程的学习者系统学习计算机硬件组成数据表示运算器存储系统指令系统CPU控制器总线I/O系统和整机工作过程的静态学习模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-computer-organization/",
+  "scope": "/module-computer-organization/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

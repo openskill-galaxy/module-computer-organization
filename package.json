@@ -2,7 +2,7 @@
   "name": "openskill-module-computer-organization",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "面向计算机专业408考研基础底层编程与嵌入式入门",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -66,8 +66,10 @@
       "补码"
     ],
     "difficulty": "easy",
-    "chapter": "mod-computer-organization-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [
+      "co-kp-0018"
+    ],
     "estimated_time": 3
   },
   {
@@ -103,7 +105,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-computer-organization-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "co-kp-0018"
+    ],
     "estimated_time": 3
   },
   {
@@ -210,7 +214,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-computer-organization-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "co-kp-0009"
+    ],
     "estimated_time": 3
   },
   {
@@ -245,7 +251,7 @@
       "映射方式"
     ],
     "difficulty": "medium",
-    "chapter": "mod-computer-organization-c-1",
+    "chapter": "mod-computer-organization-c-2",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -319,7 +325,10 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-computer-organization-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "co-kp-0084",
+      "co-kp-0085"
+    ],
     "estimated_time": 3
   },
   {
@@ -354,7 +363,7 @@
       "数据冒险"
     ],
     "difficulty": "medium",
-    "chapter": "mod-computer-organization-c-1",
+    "chapter": "mod-computer-organization-c-2",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -390,8 +399,11 @@
       "中断向量"
     ],
     "difficulty": "medium",
-    "chapter": "mod-computer-organization-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-computer-organization-c-3",
+    "knowledge_points": [
+      "co-kp-0120",
+      "co-kp-0124"
+    ],
     "estimated_time": 3
   },
   {
@@ -427,7 +439,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-computer-organization-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "co-kp-0128"
+    ],
     "estimated_time": 3
   },
   {
@@ -463,7 +477,7 @@
       "性能计算"
     ],
     "difficulty": "hard",
-    "chapter": "mod-computer-organization-c-1",
+    "chapter": "mod-computer-organization-c-3",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -708,8 +722,10 @@
       "补码运算"
     ],
     "difficulty": "medium",
-    "chapter": "mod-computer-organization-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [
+      "co-kp-0032"
+    ],
     "estimated_time": 3
   },
   {
@@ -728,7 +744,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-computer-organization-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "co-kp-0101"
+    ],
     "estimated_time": 3
   },
   {
@@ -765,8 +783,11 @@
       "数据通路"
     ],
     "difficulty": "hard",
-    "chapter": "mod-computer-organization-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-computer-organization-c-1",
+    "knowledge_points": [
+      "co-kp-0088",
+      "co-kp-0086"
+    ],
     "estimated_time": 5
   }
 ]

@@ -2598,7 +2598,8 @@
     "description": "计算机组成标签：加法器",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "加法器"
+    "slug": "加法器-co-tag-289",
+    "editorialStatus": "draft"
   },
   {
     "id": "co-tag-290",
@@ -2751,7 +2752,8 @@
     "description": "计算机组成标签：MIPS",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "mips"
+    "slug": "mips-co-tag-306",
+    "editorialStatus": "draft"
   },
   {
     "id": "co-tag-307",

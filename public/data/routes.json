@@ -7,43 +7,43 @@
     "steps": [
       {
         "order": 1,
-        "title": "计算机组成原理 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "补码的表示与溢出",
+        "description": "研习主题包括数据表示、补码、溢出判断、补码运算。",
         "courseId": "mod-computer-organization-c-1",
         "lessonId": "mod-computer-organization-l-1"
       },
       {
         "order": 2,
-        "title": "计算机组成原理 配置文件覆盖与属性解析",
-        "description": "学习课时: 学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
+        "title": "寄存器与指令周期",
+        "description": "研习主题包括CPU、寄存器、指令周期、数据通路。",
         "courseId": "mod-computer-organization-c-1",
         "lessonId": "mod-computer-organization-l-2"
       },
       {
         "order": 3,
-        "title": "计算机组成原理 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "指令寻址与流水线冒险",
+        "description": "研习主题包括寻址方式、指令系统、流水线、数据冒险。",
         "courseId": "mod-computer-organization-c-2",
         "lessonId": "mod-computer-organization-l-3"
       },
       {
         "order": 4,
-        "title": "计算机组成原理 核心控制器与数据校验机制",
-        "description": "学习课时: 掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
+        "title": "缓存层次与映射",
+        "description": "研习主题包括存储层次、Cache、映射方式。",
         "courseId": "mod-computer-organization-c-2",
         "lessonId": "mod-computer-organization-l-4"
       },
       {
         "order": 5,
-        "title": "计算机组成原理 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "计算 CPI 与平均访存时间",
+        "description": "研习主题包括性能计算、CPI、Cache、平均访存时间。",
         "courseId": "mod-computer-organization-c-3",
         "lessonId": "mod-computer-organization-l-5"
       },
       {
         "order": 6,
-        "title": "计算机组成原理 可观测性日志与分布式链路监控",
-        "description": "学习课时: 配置全局日志收集管道，分析高负载服务下的运行指标波动。",
+        "title": "中断与 DMA 的数据通路",
+        "description": "研习主题包括中断、中断向量、DMA、输入输出。",
         "courseId": "mod-computer-organization-c-3",
         "lessonId": "mod-computer-organization-l-6"
       }
@@ -57,22 +57,22 @@
     "steps": [
       {
         "order": 1,
-        "title": "计算机组成原理 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "补码的表示与溢出",
+        "description": "研习主题包括数据表示、补码、溢出判断、补码运算。",
         "courseId": "mod-computer-organization-c-1",
         "lessonId": "mod-computer-organization-l-1"
       },
       {
         "order": 3,
-        "title": "计算机组成原理 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "指令寻址与流水线冒险",
+        "description": "研习主题包括寻址方式、指令系统、流水线、数据冒险。",
         "courseId": "mod-computer-organization-c-2",
         "lessonId": "mod-computer-organization-l-3"
       },
       {
         "order": 5,
-        "title": "计算机组成原理 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "计算 CPI 与平均访存时间",
+        "description": "研习主题包括性能计算、CPI、Cache、平均访存时间。",
         "courseId": "mod-computer-organization-c-3",
         "lessonId": "mod-computer-organization-l-5"
       }

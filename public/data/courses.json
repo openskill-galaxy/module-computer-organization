@@ -1,71 +1,70 @@
 [
   {
     "id": "mod-computer-organization-c-1",
-    "title": "计算机组成原理 架构原理与初始化",
+    "title": "补码的表示与溢出 / 寄存器与指令周期",
     "slug": "course-1",
-    "summary": "深度探索 计算机组成原理 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖数据表示、补码、溢出判断、补码运算、CPU、寄存器、指令周期、数据通路。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 57,
+    "estimatedHours": 0.5,
     "lessons": [
       "mod-computer-organization-l-1",
       "mod-computer-organization-l-2"
     ],
     "tags": [
-      "计算机组成原理",
-      "408",
+      "数据表示",
+      "补码",
+      "溢出判断",
+      "补码运算",
       "CPU",
-      "存储系统",
-      "Cache",
-      "指令系统",
-      "数据通路",
-      "I/O"
+      "寄存器",
+      "指令周期",
+      "数据通路"
     ]
   },
   {
     "id": "mod-computer-organization-c-2",
-    "title": "计算机组成原理 核心机制与开发实战",
+    "title": "指令寻址与流水线冒险 / 缓存层次与映射",
     "slug": "course-2",
-    "summary": "掌握 计算机组成原理 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖寻址方式、指令系统、流水线、数据冒险、存储层次、Cache、映射方式。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 57,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-computer-organization-l-3",
       "mod-computer-organization-l-4"
     ],
     "tags": [
-      "计算机组成原理",
-      "408",
-      "CPU",
-      "存储系统",
-      "Cache",
+      "寻址方式",
       "指令系统",
-      "数据通路",
-      "I/O"
+      "流水线",
+      "数据冒险",
+      "存储层次",
+      "Cache",
+      "映射方式"
     ]
   },
   {
     "id": "mod-computer-organization-c-3",
-    "title": "计算机组成原理 高级优化与生产部署",
+    "title": "计算 CPI 与平均访存时间 / 中断与 DMA 的数据通路",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖性能计算、CPI、Cache、平均访存时间、中断、中断向量、DMA、输入输出。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 57,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-computer-organization-l-5",
       "mod-computer-organization-l-6"
     ],
     "tags": [
-      "计算机组成原理",
-      "408",
-      "CPU",
-      "存储系统",
+      "性能计算",
+      "CPI",
       "Cache",
-      "指令系统",
-      "数据通路",
-      "I/O"
+      "平均访存时间",
+      "中断",
+      "中断向量",
+      "DMA",
+      "输入输出"
     ]
   }
 ]
